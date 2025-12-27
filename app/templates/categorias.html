@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Categorías{% endblock %}
+
+{% block content %}
+  <h1>Selecciona una categoría</h1>
+  <p class="small">Luego comenzará el cuestionario.</p>
+
+  <form method="POST" class="actions">
+    {% for categoria in categorias %}
+      <button type="submit" name="categoria" value="{{ categoria }}" class="secondary">
+        {{ categoria }}
+      </button>
+    {% endfor %}
+  </form>
+
+  <div class="navlinks">
+    <a class="btn secondary" href="{{ url_for('app.home') }}">Volver</a>
+  </div>
+{% endblock %}

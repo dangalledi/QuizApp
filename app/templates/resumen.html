@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Resumen{% endblock %}
+
+{% block content %}
+  <h1>Resumen</h1>
+  <p><b>Puntaje en esta partida:</b> {{ puntaje_actual }}</p>
+
+  <hr>
+
+  <h2>Histórico por categoría</h2>
+  <ul class="list">
+    {% for p in puntajes %}
+      <li>
+        <b>{{ p.categoria }}</b> — total acumulado: {{ p.puntaje }} — intentos: {{ p.intentos }}
+      </li>
+    {% else %}
+      <li>No hay datos aún.</li>
+    {% endfor %}
+  </ul>
+
+  <div class="actions">
+    <a class="btn secondary" href="{{ url_for('app.seleccionar_categoria') }}">Elegir otra categoría</a>
+    <a class="btn secondary" href="{{ url_for('app.home') }}">Inicio</a>
+  </div>
+{% endblock %}

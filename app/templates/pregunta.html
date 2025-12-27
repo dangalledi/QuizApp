@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Pregunta{% endblock %}
+
+{% block content %}
+  <h2>Pregunta {{ idx }} de {{ total }}</h2>
+
+  <h1>{{ pregunta.texto }}</h1>
+
+  {% if error %}
+    <div class="error">{{ error }}</div>
+  {% endif %}
+
+  <form method="POST">
+    {% for opcion in pregunta.opciones %}
+      <label class="option">
+        <input type="radio" name="respuesta" value="{{ opcion }}" required>
+        <span>{{ opcion }}</span>
+      </label>
+    {% endfor %}
+
+    <div class="actions">
+      <button type="submit">Responder</button>
+    </div>
+  </form>
+{% endblock %}

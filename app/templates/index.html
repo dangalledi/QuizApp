@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+  <h1>Bienvenido</h1>
+  <p class="small">Elige un usuario o crea uno nuevo para comenzar.</p>
+
+  <form method="POST" class="form-row">
+    <div>
+      <label for="usuario">Usuario existente</label>
+      <select id="usuario" name="usuario">
+        <option value="" selected>Seleccionar…</option>
+        {% for user in usuarios %}
+          <option value="{{ user.nombre }}">{{ user.nombre }}</option>
+        {% endfor %}
+      </select>
+
+      <div class="actions">
+        <button type="submit" class="secondary">Entrar con usuario seleccionado</button>
+      </div>
+    </div>
+
+    <hr>
+
+    <div>
+      <label for="nuevo_usuario">Crear usuario nuevo</label>
+      <input id="nuevo_usuario" type="text" name="nuevo_usuario" placeholder="Ingresa tu nombre">
+
+      <div class="actions">
+        <button type="submit">Crear y continuar</button>
+      </div>
+    </div>
+  </form>
+{% endblock %}

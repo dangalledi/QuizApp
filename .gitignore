@@ -1,0 +1,16 @@
+# venv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Flask / instance
+instance/
+*.db
+
+# Env files
+.env
+.env.*

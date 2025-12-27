@@ -1,0 +1,182 @@
+[
+  {
+    "categoria": "idi-opengl",
+    "texto": "En una aplicación OpenGL con Qt, ¿qué clase se deriva para poder usar OpenGL dentro de un widget?",
+    "opciones": ["QWidget", "QOpenGLWidget", "QMainWindow", "QPainter"],
+    "correcta": "QOpenGLWidget"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué métodos virtuales debes implementar típicamente en una clase que hereda de QOpenGLWidget?",
+    "opciones": ["initializeGL, paintGL, resizeGL", "setupGL, drawGL, updateGL", "init, render, resize", "startGL, loopGL, endGL"],
+    "correcta": "initializeGL, paintGL, resizeGL"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Para qué se usa un VAO (Vertex Array Object) en OpenGL 3.3 core?",
+    "opciones": ["Para almacenar texturas", "Para encapsular el estado de atributos de vértice y sus VBOs", "Para compilar shaders", "Para definir la cámara"],
+    "correcta": "Para encapsular el estado de atributos de vértice y sus VBOs"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué llamada crea identificadores de VAO en OpenGL?",
+    "opciones": ["glCreateVertexArray", "glGenVertexArrays", "glNewVAO", "glBindVertexArray"],
+    "correcta": "glGenVertexArrays"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué llamada activa (bindea) el VAO con el que vas a trabajar/pintar?",
+    "opciones": ["glUseProgram", "glBindVertexArray", "glBindBuffer", "glEnableVertexAttribArray"],
+    "correcta": "glBindVertexArray"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué llamada reserva y envía datos a la GPU para un VBO?",
+    "opciones": ["glBufferData", "glVertexAttribPointer", "glDrawArrays", "glUniform1f"],
+    "correcta": "glBufferData"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué función indica a la GPU cómo interpretar un atributo de vértice (por ejemplo, posición vec3)?",
+    "opciones": ["glEnableVertexAttribArray", "glVertexAttribPointer", "glGetAttribLocation", "glBindBuffer"],
+    "correcta": "glVertexAttribPointer"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué llamada se usa típicamente para dibujar un modelo con triángulos usando un VAO ya configurado?",
+    "opciones": ["glDrawArrays", "glDrawPixels", "glBegin/glEnd", "glDispatchCompute"],
+    "correcta": "glDrawArrays"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "En OpenGL 3.3 core, ¿en qué shader se ejecuta un programa 'por vértice'?",
+    "opciones": ["Fragment Shader", "Vertex Shader", "Geometry Shader", "Compute Shader"],
+    "correcta": "Vertex Shader"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué shader se ejecuta 'por fragmento' (potencial píxel) y suele decidir el color final?",
+    "opciones": ["Vertex Shader", "Fragment Shader", "Tessellation Shader", "Geometry Shader"],
+    "correcta": "Fragment Shader"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué palabra clave en GLSL descarta un fragmento desde el Fragment Shader?",
+    "opciones": ["break", "discard", "drop", "killall"],
+    "correcta": "discard"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué son los 'uniforms' en GLSL?",
+    "opciones": ["Variables solo escritura entre VS y FS", "Variables globales de solo lectura constantes durante al menos una primitiva", "Atributos por vértice", "Texturas obligatorias"],
+    "correcta": "Variables globales de solo lectura constantes durante al menos una primitiva"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué función se usa para obtener la localización de un uniform por su nombre en el shader?",
+    "opciones": ["glGetUniformLocation", "glGetAttribLocation", "glUniformLocation", "glBindUniform"],
+    "correcta": "glGetUniformLocation"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué llamada sirve para enviar un float a un uniform (ya con localización obtenida)?",
+    "opciones": ["glUniform1f", "glUniform3fv", "glUniformMatrix4fv", "glVertexAttribPointer"],
+    "correcta": "glUniform1f"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Cuál es un orden correcto (simplificado) de etapas: transformar a coordenadas de clipping, viewport, culling, rasterización, z-buffer?",
+    "opciones": ["Rasterización → Z-buffer → Viewport → Culling → Clipping", "Clipping → Viewport → Culling → Rasterización → Z-buffer", "Z-buffer → Rasterización → Culling → Viewport → Clipping", "Viewport → Clipping → Rasterización → Culling → Z-buffer"],
+    "correcta": "Clipping → Viewport → Culling → Rasterización → Z-buffer"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Qué técnica elimina caras que miran en dirección opuesta a la cámara para mejorar rendimiento?",
+    "opciones": ["Alpha blending", "Back-face culling", "Mipmapping", "Ray tracing"],
+    "correcta": "Back-face culling"
+  },
+  {
+    "categoria": "idi-opengl",
+    "texto": "¿Para qué sirve el Z-buffer (test de profundidad)?",
+    "opciones": ["Elegir la textura correcta", "Decidir qué fragmento queda visible según profundidad", "Cambiar el color de fondo", "Interpolar normales"],
+    "correcta": "Decidir qué fragmento queda visible según profundidad"
+  },
+  {
+    "categoria": "idi-iluminacion",
+    "texto": "En el modelo empírico típico, ¿qué componentes tiene Phong?",
+    "opciones": ["Ambient + Difuso + Especular", "Solo Difuso", "Solo Especular", "Emisión + Transparencia"],
+    "correcta": "Ambient + Difuso + Especular"
+  },
+  {
+    "categoria": "idi-iluminacion",
+    "texto": "Si calculas iluminación en el Vertex Shader, ¿qué problema puede aparecer respecto a reflejos especulares?",
+    "opciones": ["Siempre se ven más realistas", "Pueden perderse o verse poco realistas por interpolación", "Aumenta automáticamente el número de triángulos", "No afecta en absoluto"],
+    "correcta": "Pueden perderse o verse poco realistas por interpolación"
+  },
+  {
+    "categoria": "idi-iluminacion",
+    "texto": "¿Qué suele provocar que se vean claramente las aristas (aspecto facetado) en un modelo iluminado?",
+    "opciones": ["Usar normal por cara", "Usar normal por vértice", "Usar texturas", "Activar blending"],
+    "correcta": "Usar normal por cara"
+  },
+  {
+    "categoria": "idi-camara",
+    "texto": "En una cámara, ¿qué representan ZNear y ZFar?",
+    "opciones": ["El tamaño del viewport", "Los planos de recorte cercano y lejano", "El ángulo de Euler ψ y θ", "La posición del foco"],
+    "correcta": "Los planos de recorte cercano y lejano"
+  },
+  {
+    "categoria": "idi-camara",
+    "texto": "¿Qué función se usa típicamente para construir una View Matrix a partir de OBS, VRP y up?",
+    "opciones": ["glm::ortho", "glm::lookAt", "glm::perspective", "glm::rotate"],
+    "correcta": "glm::lookAt"
+  },
+  {
+    "categoria": "idi-camara",
+    "texto": "Si quieres ver una escena “en planta” (desde arriba) con una cámara ortogonal, ¿qué up vector es típico para mirar hacia abajo en Y?",
+    "opciones": ["(0,1,0)", "(0,0,1)", "(0,0,-1)", "(1,0,0)"],
+    "correcta": "(0,0,-1)"
+  },
+  {
+    "categoria": "idi-qt",
+    "texto": "En Qt, ¿cómo se llama el mecanismo para conectar eventos de widgets con métodos?",
+    "opciones": ["Threads y locks", "Signals y slots", "Callbacks de OpenGL", "Eventos del sistema operativo (solo)"],
+    "correcta": "Signals y slots"
+  },
+  {
+    "categoria": "idi-qt",
+    "texto": "¿Qué layout organiza widgets en filas y columnas?",
+    "opciones": ["QHBoxLayout", "QVBoxLayout", "QGridLayout", "QStackedLayout"],
+    "correcta": "QGridLayout"
+  },
+  {
+    "categoria": "idi-interaccion",
+    "texto": "¿Qué ley se usa para modelar el tiempo de apuntar/clicar un objetivo en función de distancia y tamaño?",
+    "opciones": ["Ley de Fitts", "Ley de Moore", "Ley de Ohm", "Ley de Shannon-Fano"],
+    "correcta": "Ley de Fitts"
+  },
+  {
+    "categoria": "idi-interaccion",
+    "texto": "¿Qué ley se usa para estimar el tiempo de decisión según el número de opciones en un menú?",
+    "opciones": ["Ley de Hick-Hyman", "Ley de Fitts", "Ley de Steering", "Ley de Newton"],
+    "correcta": "Ley de Hick-Hyman"
+  },
+  {
+    "categoria": "idi-interaccion",
+    "texto": "En usabilidad, ¿qué describe mejor la 'frecuencia de errores'?",
+    "opciones": ["Una medida objetiva (p. ej., nº de errores / nº de usuarios)", "Una medida puramente estética", "Una medida siempre subjetiva", "Una medida exclusiva de rendimiento de GPU"],
+    "correcta": "Una medida objetiva (p. ej., nº de errores / nº de usuarios)"
+  },
+  {
+    "categoria": "idi-datos-graficas",
+    "texto": "¿Cuál es un problema típico de un gráfico de barras con eje Y que no empieza en 0?",
+    "opciones": ["Mejora la comparación", "Exagera visualmente diferencias", "Reduce el ruido", "Obliga a usar 3D"],
+    "correcta": "Exagera visualmente diferencias"
+  },
+  {
+    "categoria": "idi-datos-graficas",
+    "texto": "¿Cuál es una recomendación habitual al comparar cantidades entre categorías?",
+    "opciones": ["Usar pie chart 3D siempre", "Usar gráfico de barras con eje desde 0", "Evitar etiquetas", "Usar perspectiva para que se vea más “real”"],
+    "correcta": "Usar gráfico de barras con eje desde 0"
+  }
+]
